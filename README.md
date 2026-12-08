@@ -1,4 +1,4 @@
-# [Buy me a coffee](https://rajnishspandey.gumroad.com/coffee)
+# [Buy me a coffee](https://razorpay.me/@queryzens)
 
 Pre-requisites - jupyter Notebook needs to be installed
 
@@ -32,4 +32,4 @@ Pre-requisites - jupyter Notebook needs to be installed
 
 >   [15. Method Chaining](https://leetcode.com/problems/method-chaining/description/?envType=study-plan-v2&envId=introduction-to-pandas&lang=pythondata)
 
-# [Buy me a coffee](https://rajnishspandey.gumroad.com/coffee)
+# [Buy me a coffee](https://razorpay.me/@queryzens)
